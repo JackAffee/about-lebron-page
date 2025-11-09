@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeBron James - Totally Serious About Me Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>LeBron James</h1>
+    <p><em>Professional basketball hero, taco enthusiast, and part-time meme icon.</em></p>
+    <p id="greeting"></p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Introduction</h2>
+      <p>Hello! I’m <strong>LeBron James</strong> — or at least a fictional HTML version of him. This page is a humorous “About Me” for an IT&C 101 lab. No actual dunks were performed while typing this.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p>I graduated from the prestigious <em>School of Dunkology</em>, majoring in “Physics of Flight” and minoring in “Trash Talk 101.”</p>
+    </section>
+
+    <section>
+      <h2>Hobbies</h2>
+      <p>I enjoy collecting championship rings, starring in commercials, and pretending to be humble in interviews. My other hobbies include motivational speeches to houseplants and testing how many tacos I can eat before practice.</p>
+    </section>
+
+    <section>
+      <h2>Achievements</h2>
+      <p>Four NBA championships, two acting credits, and one perfectly executed no-look pass to the fridge at midnight.</p>
+    </section>
+
+    <section>
+      <h2>Try a Dunk!</h2>
+      <p>Click the button to see how your dunk attempt goes!</p>
+      <button id="dunkButton">Attempt Dunk</button>
+      <p id="dunkResult">No dunks attempted yet.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Disclaimer:</strong> This is a funny student project. LeBron probably didn’t write this (yet).</p>
+    <p id="datetime"></p>
+  </footer>
+
+  <script>
+    // Greeting based on time
+    const hour = new Date().getHours();
+    const greeting = document.getElementById("greeting");
+    if (hour < 12) {
+      greeting.textContent = "Good morning! Time for a quick warm-up dunk!";
+    } else if (hour < 18) {
+      greeting.textContent = "Good afternoon! Remember: greatness never rests!";
+    } else {
+      greeting.textContent = "Good evening! Time to review highlight reels!";
+    }
+
+    // Show current date and time
+    document.getElementById("datetime").textContent =
+      "Current date and time: " + new Date().toLocaleString();
+
+    // Dunk button interaction
+    const dunkButton = document.getElementById("dunkButton");
+    const dunkResult = document.getElementById("dunkResult");
+    dunkButton.addEventListener("click", function() {
+      const outcomes = [
+        "You dunked so hard you broke imaginary backboards!",
+        "Oops — airball. But at least you looked cool.",
+        "LeBron nodded in approval from afar.",
+        "You tripped over your shoelaces, but the crowd still cheered.",
+        "You pulled off a windmill dunk — in your imagination!"
+      ];
+      const random = Math.floor(Math.random() * outcomes.length);
+      dunkResult.textContent = outcomes[random];
+    });
+  </script>
+</body>
+</html>

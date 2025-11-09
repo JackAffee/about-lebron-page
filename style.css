@@ -1,0 +1,92 @@
+/* General page setup */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom, #111, #1a1a1a);
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Header styling */
+header {
+  background-color: #222;
+  padding: 30px;
+  border-bottom: 4px solid gold;
+}
+
+header h1 {
+  color: gold;
+  margin-bottom: 5px;
+  text-shadow: 2px 2px #000;
+}
+
+header p em {
+  font-style: italic;
+  color: #f7c948;
+}
+
+/* Main sections */
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+section {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  border: 1px solid #333;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+section h2 {
+  color: #f7c948;
+  border-bottom: 1px dotted #f7c948;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+  text-shadow: 1px 1px #000;
+}
+
+/* Paragraphs */
+p {
+  line-height: 1.6;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* Dunk button */
+button {
+  padding: 12px 25px;
+  font-size: 16px;
+  background: gold;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: orange;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px gold;
+}
+
+/* Footer styling */
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #222;
+  border-top: 4px solid gold;
+  font-size: 14px;
+  color: #ccc;
+}
+
+footer strong {
+  color: gold;
+}
+
